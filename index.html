@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8e9f1">
+<title>حاجة صغيرة ليكي ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{--pink:#f5dce9;--rose:#c86b91;--mauve:#806078;--ink:#493847;--cream:#fff9fc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Cairo',Tahoma,sans-serif;color:var(--ink);background:#171b3d;overflow-x:hidden}
+.sky{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#111735 0%,#292653 48%,#583b68 100%)}
+.sky:before,.sky:after{content:"";position:absolute;inset:-50%;background-image:radial-gradient(2px 2px at 10% 20%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 30% 70%,#ffe9fa 98%,transparent),radial-gradient(2px 2px at 75% 30%,#fff 98%,transparent),radial-gradient(1px 1px at 60% 80%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 90% 60%,#ffe9fa 98%,transparent);background-size:280px 240px;animation:skyDrift 75s linear infinite;opacity:.8}
+.sky:after{background-size:390px 330px;animation-duration:110s;animation-direction:reverse;opacity:.45}
+@keyframes skyDrift{to{transform:translate3d(100px,180px,0)}}
+.meteor{position:absolute;width:110px;height:2px;background:linear-gradient(90deg,#fff,transparent);transform:rotate(-35deg);animation:shoot 6s linear infinite;opacity:0}
+.meteor:nth-child(1){top:18%;left:-15%;animation-delay:1s}.meteor:nth-child(2){top:48%;left:-20%;animation-delay:4s}.meteor:nth-child(3){top:70%;left:-15%;animation-delay:8s}
+@keyframes shoot{0%{transform:translate(0,0) rotate(-35deg);opacity:0}8%{opacity:1}30%{transform:translate(125vw,55vh) rotate(-35deg);opacity:0}100%{opacity:0}}
+
+button{font:inherit;cursor:pointer}
+section{min-height:100vh;padding:76px 20px;display:flex;align-items:center;justify-content:center;position:relative;isolation:isolate;background:transparent}
+#intro{background:transparent}
+#miss{background:transparent}
+#details{background:transparent}
+#dream{background:transparent}
+#hearts{background:transparent}
+#surprise{background:transparent}
+#million{background:transparent}
+.wrap{width:min(920px,100%);margin:auto;text-align:center}
+.panel{background:linear-gradient(145deg,#ffffffed,#f8e9f2e8);border:1px solid #ffffffa8;box-shadow:0 18px 55px #080d2c55;border-radius:30px;padding:clamp(25px,5vw,55px);backdrop-filter:blur(12px)}
+h1,h2,p{margin-top:0}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.35;color:#9e5278}
+h2{font-size:clamp(1.7rem,4vw,2.7rem);color:#a45b7e;margin-bottom:20px}
+p{font-size:clamp(1.03rem,2.4vw,1.22rem);line-height:2.15;white-space:pre-line}
+.small{font-size:.95rem;color:#98778b}
+.btn{border:0;border-radius:999px;padding:13px 27px;background:linear-gradient(135deg,#c96f98,#a85d87);color:white;box-shadow:0 9px 24px #b56b922e;transition:.2s}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.04)}
+.heart{font-size:3rem;color:#d8759e;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.18)}}
+.floating{position:absolute;color:#d78aaa;opacity:.4;animation:float 7s ease-in-out infinite;pointer-events:none}
+@keyframes float{50%{transform:translateY(-24px) rotate(12deg)}}
+.chat{max-width:720px;margin:25px auto 0;text-align:right}
+.bubble{background:#fff;border-radius:22px 22px 5px 22px;padding:22px 25px;box-shadow:0 8px 24px #9c63801a;line-height:2.1;font-size:1.1rem;animation:appear .8s both}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.hearts{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:28px 0}
+.heart-card{background:#fff;border:1px solid #f4d7e5;border-radius:22px;padding:20px 10px;color:#965776;box-shadow:0 8px 24px #9c638015;transition:.2s}
+.heart-card:hover{transform:translateY(-7px) scale(1.025);box-shadow:0 15px 30px #b96d9328}
+.heart-card.selected{border:2px solid #c96f98;box-shadow:0 0 0 5px #f5dce9,0 14px 30px #b96d9330;transform:translateY(-5px)}
+.heart-card.selected .emoji{animation:heartPop .45s ease}
+@keyframes heartPop{50%{transform:scale(1.35) rotate(-8deg)}}
+.heart-card .emoji{display:block;font-size:2.7rem}
+.reveal{display:none;margin:20px auto 0;max-width:680px;text-align:right;background:#fff;border-radius:22px;padding:24px;line-height:2.1;box-shadow:0 10px 30px #9c638018;white-space:pre-line}
+.reveal.show{display:block;animation:heartReveal .65s cubic-bezier(.2,.8,.2,1) both}
+.reveal:before{content:'♥';display:block;text-align:center;font-size:2.2rem;color:#d8759e;margin-bottom:8px;animation:pulse 1.4s infinite}
+@keyframes heartReveal{from{opacity:0;transform:translateY(22px) scale(.94);filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.photo-card{background:white;border-radius:22px;padding:12px;box-shadow:0 10px 28px #9c63801c;overflow:hidden;animation:appear .7s both}.photo-card:nth-child(2){animation-delay:.12s}.photo-card:nth-child(3){animation-delay:.24s}
+.photo-card img{width:100%;height:320px;object-fit:cover;border-radius:15px;display:block}
+.photo-card p{font-weight:700;color:#a45b7e;margin:12px 4px 4px;line-height:1.7}
+.counter{font-size:clamp(2rem,7vw,4.8rem);font-weight:800;color:#b45f89;direction:ltr;font-variant-numeric:tabular-nums;margin:15px 0}
+.word-cloud{height:calc(100vh - 190px);min-height:430px;width:100%;overflow:hidden;position:relative;border-radius:24px;background:linear-gradient(180deg,#141a3df2,#392750ed);border:1px solid #ffffff55;margin:22px 0}
+.word-cloud span{position:absolute;color:#c56e96;white-space:nowrap;font-weight:700;animation:drift 5s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateY(-15px) rotate(7deg)}}
+.endline{font-size:clamp(1.35rem,3.8vw,2rem);font-weight:800;color:#9e5278;line-height:1.9}
+footer{padding:25px;text-align:center;color:#a17f93;font-size:.9rem}
+@media(max-width:650px){.hearts{grid-template-columns:1fr}.photo-grid{grid-template-columns:1fr}.photo-card img{height:auto;max-height:430px;object-fit:contain;background:#fbf1f7}.panel{border-radius:24px}}
+</style>
+</head>
+<body>\n<div class="sky" aria-hidden="true"><i class="meteor"></i><i class="meteor"></i><i class="meteor"></i></div>
+<div class="floating" style="top:8%;right:8%;font-size:32px">♡</div>
+<div class="floating" style="top:35%;left:7%;font-size:25px;animation-delay:1s">✦</div>
+<div class="floating" style="bottom:12%;right:12%;font-size:28px;animation-delay:2s">♡</div>
+
+<section id="intro">
+ <div class="wrap panel">
+  <div class="heart">♡</div>
+  <h1>حاجة صغيرة ليكي</h1>
+  <p>عملتلك حاجة بسيطة كده، عشان حسيت إنك مخنوقة شوية من المذاكرة والضغط، فحبيت أعملك حاجة مختلفة تفصلك عن كل ده ولو لدقايق بسيطة.
+وكمان لقيت إنها فرصة حلوة أقدر أعبرلك فيها عن جزء صغير من حبي ليكي، وأقولك شوية حاجات يمكن مش بعرف أعبّر عنها بالشكل الكافي.
+أتمنى لما تفتحي الصفحة دي تبتسمي، وتنسي تعبك ولو للحظة، وتعرفي إن فيه حد بيتمنى يشوفك دايمًا مبسوطة. ❤️</p>
+  <button class="btn" onclick="go('miss')">لسه في حاجات تانية ليكي ♡</button>
+ </div>
+</section>
+
+<section id="miss">
+ <div class="wrap panel">
+  <h2>وحشتيني ❤️</h2>
+  <div class="chat"><div class="bubble">يمكن بقالي فترة مقصر معاكي، ويمكن مش بعرف أعبّرلك عن اللي جوايا بالشكل الكافي، بس بجد إنتِ وحشاني، ووحشني كل ثانية بنقعدها مع بعض.
+<br><br>عايز أقولك إن أنا ببقى فرحان حتى بمجرد إننا فاتحين شات، حتى لو مفيش كلام بينا، وحتى لو كل اللي حاصل إننا ساكتين. أنا بالنسبالي كسبت الدنيا لمجرد إنك موجودة معايا، وإننا بنتشارك حتى لحظات السكوت.
+<br><br>وعارف إني رخم شوية في موضوع الكلام، بس للأسف دي طبيعتي، أنا أصلًا مش بحب أتكلم كتير، بس بحاول أغير من نفسي وأتعود أعبّر أكتر، عشانك وعشان متحسيش في يوم إني مش مهتم.
+<br><br>بحبك أوي يا بنوتي، وبجد وحشتيني أكتر ما تتخيلي. ❤️</div></div>
+  <p class="heart">♡</p><button class="btn" onclick="go('details')">كمّلي ♡</button>
+ </div>
+</section>
+
+<section id="details">
+ <div class="wrap panel">
+  <h2>أنا بحب فيكي كل حاجة..</h2>
+  <p>عارفة، أنا ساعات بحاول أفكر إيه أكتر حاجة بحبها فيكي، وبكتشف إني مش بعرف أختار.
+بحب ضحكتك أوي، وبحب شكلك وعيونك، وبحب روحك وشخصيتك، وبحب شعرك وطريقة لبسك، وبحب إيديكي الي شبه صوابع الكوفته ، وبحب عقلك وطريقة تفكيرك.
+بس تعرفي  أنا مش بحب كل حاجة من دول لوحدها، أنا بحب إن كل التفاصيل دي بتكوّن إنسانة واحدة، والإنسانة دي هي إنتِ.
+يمكن الكلام مش كفاية يوصف اللي جوايا، بس بجد أنا بعشق كل حاجة فيكي، حتى التفاصيل الصغيرة اللي يمكن إنتِ نفسك مش واخدة بالك منها. ❤️</p>
+  <button class="btn" onclick="go('dream')">لسه في كلام ♡</button>
+ </div>
+</section>
+
+<section id="dream">
+ <div class="wrap panel">
+  <h2>عارفة نفسي نفسي في إيه؟</h2>
+  <p>عارفة، أنا مستني اليوم اللي هقابلك فيه ، وأسرح في عيونك، وألعب في شعرك، وأمسك إيديكي.
+نفسي أعيش معاكي اللحظات اللي طول الوقت بتخيلها، وأقولك قد إيه أنا مبسوط إن اليوم ده جه أخيرًا.
+ونفسي أخدك في حضني وأقولك إنك أجمل وأحلى هدية من ربنا ليا، وإن وجودك في حياتي حاجة غالية أوي عندي.
+وإنّي هفضل أحبك لآخر يوم في عمري. ❤️</p>
+  <div class="heart">♡</div><button class="btn" onclick="go('hearts')">اختاري قلب وافتحيه</button>
+ </div>
+</section>
+
+<section id="hearts">
+ <div class="wrap panel">
+  <h2>اختاري قلب وافتحيه</h2>
+  <p class="small">اختاري قلب واحد، وهتظهرلك رسالته ❤️</p>
+  <div class="hearts">
+   <button type="button" class="heart-card" data-heart="0"><span class="emoji">❤️</span>قلب ليكي</button>
+   <button type="button" class="heart-card" data-heart="1"><span class="emoji">💗</span>قلب لضحكتك</button>
+   <button type="button" class="heart-card" data-heart="2"><span class="emoji">💝</span>قلب سرّي</button>
+  </div>
+  <div id="message" class="reveal"></div>
+  <p id="allDone" class="small" style="display:none">لسه في كلام كتير جوايا، بس خلينا نخلي الباقي مفاجأة ليكي. ❤️</p>
+  <button class="btn" onclick="go('surprise')">المفاجأة الصغيرة 🎁</button>
+ </div>
+</section>
+
+<section id="surprise">
+ <div class="wrap">
+  <div class="panel">
+   <h2>المفاجأة الصغيرة ليكي 🎁</h2>
+   <div class="photo-grid">
+    <div class="photo-card"><img src="images/duck.png" alt="صورة البطتين"><p>أحلى بطبوطة في الدنيا 🐥</p></div>
+    <div class="photo-card"><img src="images/little-girl.png" alt="صورة بنوتي قدام المدرسة"><p>بنوتي أهوه ❤️</p></div>
+    <div class="photo-card"><img src="images/eyes.png" alt="صورتها جوه العيون"><p>شلتك في عيوني يا عيوني 🥹</p></div>
+   </div>
+   <br><button class="btn" onclick="go('million')">وفيه كمان حاجة أخيرة ♡</button>
+  </div>
+ </div>
+</section>
+
+<section id="million">
+ <div class="wrap panel">
+  <h2>100,000,000 مرة بحبك</h2>
+  <p>100 مليون مرة، وكلمة بحبك هتملأ السما والشاشة كلها ❤️</p>
+  <div class="counter" id="count">0 / 100,000,000</div>
+  <div class="word-cloud" id="cloud" aria-live="polite"></div>
+  <button class="btn" id="more" onclick="addLove()">زودي بحبك ❤️</button>
+  <button class="btn" onclick="go('last')">آخر حاجة ليكي ❤️</button>
+ </div>
+</section>
+
+<section id="last">
+ <div class="wrap panel">
+  <div class="heart">♡</div>
+  <h2>آخر كلمة.. ❤️</h2>
+  <p class="endline">حتى لو كتبت بحبك مليون مرة، برضو مش هتكون كفاية.</p>
+  <p>بحبك يا بنوتي ❤️</p>
+ </div>
+</section>
+<footer>اتعملت بكل الحب ❤️</footer>
+
+<script>
+function go(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
+const messages=[
+`القلب ده ليكي إنتِ ❤️
+عايزك تعرفي إنك مش مجرد شخص بحبه وخلاص، إنتِ شخص وجوده فارق معايا بجد.
+يمكن مش بعرف أقولك كل يوم قد إيه إنتِ مهمة عندي، ويمكن ساعات تصرفاتي متبينش ده، بس صدقيني إنتِ ليكي مكانة جوايا محدش يقدر ياخدها.
+بحب تفاصيلك، وضحكتك، وهزارك، وحتى رخامَتك اللي بتخليني اعشقك اكتر 
+ولو في حاجة واحدة أتمنى متنسيهاش أبدًا، فهي إنك غالية عندي أوي، وإنك تستاهلي كل الحب الحلو اللي في الدنيا. ❤️`,
+`القلب ده عشان ضحكتك ❤️
+عارفة  أنا بحب ضحكتك بشكل مش طبيعي، وبحب أشوفك مبسوطة حتى لو مش أنا السبب في ضحكتك.
+يمكن إنتِ متعرفيش إن ضحكة صغيرة منك ممكن تغيّر يومي كله، وإن مجرد ما أشوفك بتضحكي بحس إن الدنيا كلها بتضحكلي .
+وعايزك تفضلي تضحكي دايمًا، مش عشان أنا بحب ضحكتك وبس، لكن عشان إنتِ تستاهلي تكوني مبسوطة، وتعيشي أيام حلوة شبه قلبك.
+خلي ضحكتك دايمًا موجودة يا بنوتي. ❤️`,
+`القلب السرّي ❤️
+عارفة، في حاجات صغيرة بتحصل بينا يمكن إنتِ تنسيها، بس أنا بفضل فاكرها.
+ساعات بفتكر كلمة قولتيها، أو موقف ضحكنا فيه، أو حتى تفصيلة بسيطة منك، وألاقي نفسي بابتسم من غير ما أحس.
+يمكن متعرفيش، بس إنتِ بتيجي في بالي في أوقات كتير جدًا، حتى وأنا مش بكلمك.
+وده كان السر الصغير... إنك في بالي أكتر ما تتخيلي. ❤️`
+];
+let opened=new Set();
+document.querySelectorAll('.heart-card').forEach((card)=>{
+ card.addEventListener('click',()=>reveal(Number(card.dataset.heart)));
+});
+function reveal(i){
+ const box=document.getElementById('message');
+ document.querySelectorAll('.heart-card').forEach((card,index)=>card.classList.toggle('selected',index===i));
+ box.classList.remove('show'); void box.offsetWidth;
+ box.textContent=messages[i]; box.classList.add('show');
+ opened.add(i);
+ if(opened.size===3)document.getElementById('allDone').style.display='block';
+}
+let total=0;const max=100000000;const cloud=document.getElementById('cloud');
+function addLove(){
+ const add=1000000;total=Math.min(max,total+add);
+ document.getElementById('count').textContent=total.toLocaleString('en-US')+' / 100,000,000';
+ for(let i=0;i<90;i++){const s=document.createElement('span');s.textContent='بحبك';s.style.left=(Math.random()*88)+'%';s.style.top=(Math.random()*82)+'%';s.style.fontSize=(13+Math.random()*27)+'px';s.style.animationDelay=(Math.random()*2)+'s';cloud.appendChild(s)}
+ if(total>=max){document.getElementById('more').textContent='وصلنا! ❤️';document.getElementById('more').disabled=true}
+}
+</script>
+</body>
+</html>
